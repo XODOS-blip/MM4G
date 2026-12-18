@@ -76,7 +76,7 @@ jobs:
           ./gradlew assembleVanillaRelease --no-daemon --console=plain \
             -Pmh4uPortDir="$GITHUB_WORKSPACE/mh4u/port" \
             -Pmh4uApplicationId=com.xodosblip.mh4ueur \
-            -Pmh4uAppLabel=MH4U EUR
+            "-Pmh4uAppLabel=MH4U EUR"
           rm -f "${ANDROID_KEYSTORE_FILE:-/nonexistent}"
           ccache -s
       - name: Check the package
